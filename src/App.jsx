@@ -41,7 +41,7 @@ function App() {
           <h3 className="font-bold text-2xl mb-3">Tejas</h3>
           <p className="text-sm text-slate-600">
             Crafting high-performance digital learning solutions with precision,
-            clarity, and futuristic design.
+            clarity, and futuristic designs.
           </p>
         </div>
 
